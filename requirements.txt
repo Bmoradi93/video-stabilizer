@@ -1,0 +1,11 @@
+# Enhanced Video Stabilizer - Python Requirements
+# 
+# Core GUI (built-in with Python)
+# tkinter - usually included with Python
+
+# Optional dependencies for enhanced features
+tkinterdnd2>=0.3.0    # Drag & drop support
+psutil>=5.8.0         # System resource monitoring
+
+# Note: FFmpeg is required but installed separately via system package manager
+# The install.sh script will handle FFmpeg installation automatically
